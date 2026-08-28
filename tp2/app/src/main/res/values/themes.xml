@@ -1,0 +1,6 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.mmTelas" parent="Theme.Material3.DayNight.NoActionBar">
+    </style>
+
+    <style name="Theme.mmTelas" parent="Base.Theme.mmTelas" />
+</resources>
